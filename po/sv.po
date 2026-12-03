@@ -11,8 +11,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: http://code.google.com/p/input-pad/issues/entry\n"
 "POT-Creation-Date: 2014-04-18 14:45+0900\n"
 "PO-Revision-Date: 2026-11-30 14:18+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/ibus-"
 "input-pad/master/sv/>\n"
 "Language: sv\n"
@@ -52,7 +51,7 @@ msgstr "Inmatningsplatta"
 
 #: ../setup/ibus-setup-input-pad.desktop.in.in.h:1
 msgid "IBus Input Pad Setup"
-msgstr "iBus inmatningsplatta inställningar"
+msgstr "Inställningar för IBus-inmatningsplattan"
 
 #: ../setup/ibus-setup-input-pad.desktop.in.in.h:2
 msgid "Set up IBus Input Pad engine"
@@ -84,7 +83,7 @@ msgstr "Alla"
 
 #: ../setup/setup-gtk.ui.h:5
 msgid "IBus-Input-Pad Setup"
-msgstr "iBus inmatningsplatta inställningar"
+msgstr "Inställningar för IBus-inmatningsplattan"
 
 #: ../setup/setup-gtk.ui.h:6
 msgid "_Character Table Type:"
@@ -136,17 +135,17 @@ msgstr "Bekräfta"
 
 #: ../setup/setup-gtk.ui.h:18
 msgid "Are you sure to close Setup?"
-msgstr "Är du säker på att du vill stänga inställningsprogrammet?"
+msgstr "Är du säker på att du vill stänga inställningarna?"
 
 #: ../setup/setup-gtk.ui.h:19
 msgid "Are you sure to close Setup without saving configure?"
 msgstr ""
-"Är du säker på att du vill stänga inställningsprogrammet utan att spara "
+"Är du säker på att du vill stänga inställningarna utan att spara "
 "konfigurationen?"
 
 #: ../setup/setup-gtk.ui.h:20
 msgid "The input pad engine for IBus platform"
-msgstr "Inmatningsplatta motorn för IBus-plattformen"
+msgstr "Inmatningsplattans motor för IBus-plattformen"
 
 #: ../setup/setup-gtk.ui.h:21
 msgid "translator_credits"
