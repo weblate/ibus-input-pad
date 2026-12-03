@@ -4,13 +4,15 @@
 #
 # Daniel Nylander <po@danielnylander.se>, 2026.
 # Luna Jernberg <droidbittin@gmail.com>, 2026.
+# Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: ibus-input-pad HEAD\n"
 "Report-Msgid-Bugs-To: http://code.google.com/p/input-pad/issues/entry\n"
 "POT-Creation-Date: 2014-04-18 14:45+0900\n"
 "PO-Revision-Date: 2026-11-30 14:18+0000\n"
-"Last-Translator: Luna Jernberg <droidbittin@gmail.com>\n"
+"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
+"memory@weblate.org>\n"
 "Language-Team: Swedish <https://translate.fedoraproject.org/projects/ibus-"
 "input-pad/master/sv/>\n"
 "Language: sv\n"
@@ -58,7 +60,7 @@ msgstr "Ställ in iBus inmatningsplattans motor"
 
 #: ../setup/setup-gtk.c:360 ../setup/setup-gtk.ui.h:4
 msgid "Default"
-msgstr ""
+msgstr "Standard"
 
 #: ../setup/setup-gtk.c:394
 msgid "Keyboard _Theme:"
@@ -78,7 +80,7 @@ msgstr "Anpassat"
 
 #: ../setup/setup-gtk.ui.h:3
 msgid "All"
-msgstr ""
+msgstr "Alla"
 
 #: ../setup/setup-gtk.ui.h:5
 msgid "IBus-Input-Pad Setup"
@@ -110,27 +112,27 @@ msgstr "<b>Endast tangentbordets utseende</b>"
 
 #: ../setup/setup-gtk.ui.h:12
 msgid "General"
-msgstr ""
+msgstr "Allmänna"
 
 #: ../setup/setup-gtk.ui.h:13
 msgid "About"
-msgstr ""
+msgstr "Om"
 
 #: ../setup/setup-gtk.ui.h:14
 msgid "_Apply"
-msgstr ""
+msgstr "_Verkställ"
 
 #: ../setup/setup-gtk.ui.h:15
 msgid "_Cancel"
-msgstr ""
+msgstr "_Avbryt"
 
 #: ../setup/setup-gtk.ui.h:16
 msgid "_OK"
-msgstr ""
+msgstr "_OK"
 
 #: ../setup/setup-gtk.ui.h:17
 msgid "Confirm"
-msgstr ""
+msgstr "Bekräfta"
 
 #: ../setup/setup-gtk.ui.h:18
 msgid "Are you sure to close Setup?"
